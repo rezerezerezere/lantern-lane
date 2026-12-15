@@ -1,5 +1,9 @@
 # Lantern Lane — Spot the Difference
 
+[![make.fun competition](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![live rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/rezerezerezere/lantern-lane/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard)
+[![live reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/rezerezerezere/lantern-lane/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+
 A complete spot-the-difference game in one offline HTML file. Six lantern-lit
 scenes, 39 sneaky changes, one timer ticking down. Every picture is drawn by
 the game's own code from a fixed seed, so the two panels are identical except
